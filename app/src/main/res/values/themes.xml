@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base launch theme. The real Material 3 Compose theme is applied inside MainActivity
+         (spec Section 1.4 / task P0-5). This stub only exists so the app has a valid
+         manifest theme before first draw. -->
+    <style name="Theme.ChaiJunction" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

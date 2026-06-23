@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChaiJunction</string>
+
+    <!--
+      Spec Phase 6 / BK1-1 — OAuth Web Client ID created in Google Cloud Console.
+      Replace the empty value with the Web Client ID (NOT the Android client ID) printed by GCP
+      after registering the app's package name + debug-keystore SHA-1.
+      Leaving it empty disables the Drive backup gracefully — the app still works fully offline.
+    -->
+    <string name="oauth_web_client_id" translatable="false"></string>
+</resources>

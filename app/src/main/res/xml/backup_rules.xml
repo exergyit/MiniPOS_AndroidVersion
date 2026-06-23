@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android Auto Backup config. App-level backup strategy is Drive-based (spec Section 6);
+     exclude the Room DB from Android Auto Backup so it doesn't conflict. -->
+<full-backup-content>
+    <exclude domain="database" path="chai_junction.db" />
+</full-backup-content>

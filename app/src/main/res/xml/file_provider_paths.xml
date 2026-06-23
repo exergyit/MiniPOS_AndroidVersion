@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!--
+      Spec Phase 4 / B1-5 — exposes the app-private external Downloads directory so that the
+      generated bill PDFs can be shared via Intent.ACTION_SEND through FileProvider.
+    -->
+    <external-files-path
+        name="bill_pdfs"
+        path="Download/ChaiJunction/" />
+
+    <!--
+      Spec Phase 6 / BK1-3 — exposes the app-private external backup directory so that the
+      "Backup now" flow can also surface the .json snapshot through a share sheet if the user
+      asks for it.
+    -->
+    <external-files-path
+        name="backups"
+        path="Download/ChaiJunctionBackups/" />
+</paths>
